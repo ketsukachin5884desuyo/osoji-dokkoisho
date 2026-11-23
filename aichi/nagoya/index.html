@@ -77,6 +77,8 @@ h2{font-size:26px;line-height:1.3;margin:0;letter-spacing:-.01em}
 @media(max-width:900px){.grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:560px){.grid{grid-template-columns:1fr}}
 .card{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:18px;display:flex;flex-direction:column;gap:8px}
+.card-link{margin-top:auto;padding-top:6px;font-weight:800;font-size:14px;color:var(--green);text-decoration:none}
+.card-link:hover{text-decoration:underline}
 .card-top{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}.card .ic{width:22px;height:22px;flex:none;color:var(--green)}.card-name{display:flex;align-items:center;gap:8px;min-width:0}.card-name h3{margin:0;flex:1}
 .card h3{margin:0;font-size:18px}
 .cat{font-size:11px;font-weight:900;letter-spacing:.06em;background:var(--surface2);padding:5px 8px;border-radius:999px;white-space:nowrap}
@@ -201,6 +203,16 @@ ul.tight{margin:8px 0;padding-left:20px}
 ul.tight li{margin-bottom:5px}
 .taglist{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
 .taglist span{font-size:12.5px;font-weight:700;background:var(--surface2);border:1px solid var(--line);border-radius:999px;padding:5px 11px}
+
+.goods-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px;margin-top:14px}
+.goods-card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px;display:flex;flex-direction:column}
+.goods-card img{width:100%;height:160px;object-fit:contain;background:#fff;border-radius:8px}
+.goods-label{font-size:12px;color:var(--green);font-weight:800;margin-top:10px}
+.goods-name{font-weight:800;margin:6px 0}
+.goods-desc{font-size:13px;color:var(--muted)}
+.goods-price{font-size:18px;font-weight:900;margin-top:auto;padding-top:10px}
+.goods-price small{font-size:12px;font-weight:400}
+.goods-shop{font-size:12px;color:var(--muted);margin:2px 0 10px}
 </style>
 </head>
 <body>
@@ -474,70 +486,78 @@ ul.tight li{margin-bottom:5px}
 </section>
 
 <section id="goods">
-<div class="sec-head"><h2>関連用品（指定ごみ袋など）</h2><p>名古屋市の指定ごみ袋と、ごみ出しで使う消耗品です。価格は2026年11月22日の確認時点のもので、変動するためリンク先でご確認ください。</p></div>
+<div class="sec-head"><h2>関連用品（ごみ袋・消耗品など）</h2><p>名古屋市の指定ごみ袋と、ごみ出しで使う消耗品です。価格は2026年11月24日の確認時点のもので、変動するためリンク先でご確認ください。</p></div>
 <div class="aff-sample" role="note" aria-label="関連案内">
 <div class="aff-head"><span class="aff-pr">PR</span><span class="aff-tag">関連用品のご案内</span></div>
 <p style="font-size:14px;color:var(--muted)">この枠のリンクは楽天アフィリエイトリンクです。価格・在庫・送料はリンク先でご確認ください。</p>
 </div>
-<div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px;margin-top:14px">
-<div style="background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px">
-<div style="font-size:12px;color:var(--green);font-weight:800">まず試す・50枚</div>
-<div style="font-weight:800;margin:6px 0">名古屋市指定ごみ袋 可燃45L 50枚（NGY-15）</div>
-<div style="font-size:13px;color:var(--muted)">日本技研工業。45L・50枚（650×800mm・厚さ0.02mm）。</div>
-<div style="font-size:18px;font-weight:900;margin-top:8px">910円<span style="font-size:12px;font-weight:400">（税込）＋送料550円</span></div>
-<div style="font-size:12px;color:var(--muted)">楽天市場・カウモール（3,000円以上で送料無料）</div>
+<div class="goods-grid">
+<div class="goods-card">
+<img src="https://tshop.r10s.jp/kaumall/cabinet/500_321/c6239681sl.jpg?downsize=600:*" alt="名古屋市指定ごみ袋 可燃45L 50枚（NGY-15）" loading="lazy">
+<div class="goods-label">まず試す・50枚</div>
+<div class="goods-name">名古屋市指定ごみ袋 可燃45L 50枚（NGY-15）</div>
+<div class="goods-desc">日本技研工業。45L・50枚（650×800mm・厚さ0.02mm）。</div>
+<div class="goods-price">910円<small>（税込）＋送料550円</small></div>
+<div class="goods-shop">楽天市場・カウモール（3,000円以上で送料無料）</div>
 <a class="btn" href="https://hb.afl.rakuten.co.jp/hgc/59879137.1c0db6dc.16ad2b43.d810f6f4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkaumall%2F70467536%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fkaumall%2F70467536%2F" target="_blank" rel="noopener sponsored">楽天市場で見る</a>
 </div>
-<div style="background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px">
-<div style="font-size:12px;color:var(--green);font-weight:800">お試しセット・送料無料</div>
-<div style="font-weight:800;margin:6px 0">名古屋市指定ごみ袋 可燃・不燃・資源45L 各10枚入</div>
-<div style="font-size:13px;color:var(--muted)">3種類を一度に試せるセット。各10枚・計30枚。国産品。</div>
-<div style="font-size:18px;font-weight:900;margin-top:8px">870円<span style="font-size:12px;font-weight:400">（税込）</span></div>
-<div style="font-size:12px;color:var(--muted)">楽天市場・梱包屋</div>
+<div class="goods-card">
+<img src="https://image.rakuten.co.jp/konpouya/cabinet/12924750/imgrc0115576970.jpg" alt="名古屋市指定ごみ袋 可燃・不燃・資源45L 各10枚入" loading="lazy">
+<div class="goods-label">お試しセット・送料無料</div>
+<div class="goods-name">名古屋市指定ごみ袋 可燃・不燃・資源45L 各10枚入</div>
+<div class="goods-desc">3種類を一度に試せるセット。各10枚・計30枚。国産品。</div>
+<div class="goods-price">870円<small>（税込）</small></div>
+<div class="goods-shop">楽天市場・梱包屋</div>
 <a class="btn" href="https://hb.afl.rakuten.co.jp/hgc/59879137.1c0db6dc.16ad2b43.d810f6f4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkonpouya%2Fs000002%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fkonpouya%2Fs000002%2F" target="_blank" rel="noopener sponsored">楽天市場で見る</a>
 </div>
-<div style="background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px">
-<div style="font-size:12px;color:var(--green);font-weight:800">まとめ買い・送料無料</div>
-<div style="font-weight:800;margin:6px 0">名古屋市指定ごみ袋 可燃45L 600枚（CA-4）</div>
-<div style="font-size:13px;color:var(--muted)">ケミカルジャパン。30枚入×20冊。1枚あたり約16.5円。</div>
-<div style="font-size:18px;font-weight:900;margin-top:8px">9,900円<span style="font-size:12px;font-weight:400">（税込）</span></div>
-<div style="font-size:12px;color:var(--muted)">楽天市場・リコロshop</div>
+<div class="goods-card">
+<img src="https://tshop.r10s.jp/ricoro/cabinet/ikou_20100202_001/img10262777334.jpg?_ex=600x600" alt="名古屋市指定ごみ袋 可燃45L 600枚（CA-4）" loading="lazy">
+<div class="goods-label">まとめ買い・送料無料</div>
+<div class="goods-name">名古屋市指定ごみ袋 可燃45L 600枚（CA-4）</div>
+<div class="goods-desc">ケミカルジャパン。30枚入×20冊。1枚あたり約16.5円。</div>
+<div class="goods-price">9,900円<small>（税込）</small></div>
+<div class="goods-shop">楽天市場・リコロshop</div>
 <a class="btn" href="https://hb.afl.rakuten.co.jp/hgc/59879137.1c0db6dc.16ad2b43.d810f6f4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fricoro%2Fc-ca-4%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fricoro%2Fc-ca-4%2F" target="_blank" rel="noopener sponsored">楽天市場で見る</a>
 </div>
-<div style="background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px">
-<div style="font-size:12px;color:var(--green);font-weight:800">まとめ買い・送料無料</div>
-<div style="font-weight:800;margin:6px 0">名古屋市指定ごみ袋 不燃45L 600枚（CA-8）</div>
-<div style="font-size:13px;color:var(--muted)">ケミカルジャパン。10枚入×60冊・厚さ0.03mm。1枚あたり約18.0円。</div>
-<div style="font-size:18px;font-weight:900;margin-top:8px">10,802円<span style="font-size:12px;font-weight:400">（税込）</span></div>
-<div style="font-size:12px;color:var(--muted)">楽天市場・リコロshop</div>
+<div class="goods-card">
+<img src="https://tshop.r10s.jp/ricoro/cabinet/ikou_20100202_001/img10262777571.jpg?_ex=600x600" alt="名古屋市指定ごみ袋 不燃45L 600枚（CA-8）" loading="lazy">
+<div class="goods-label">まとめ買い・送料無料</div>
+<div class="goods-name">名古屋市指定ごみ袋 不燃45L 600枚（CA-8）</div>
+<div class="goods-desc">ケミカルジャパン。10枚入×60冊・厚さ0.03mm。1枚あたり約18.0円。</div>
+<div class="goods-price">10,802円<small>（税込）</small></div>
+<div class="goods-shop">楽天市場・リコロshop</div>
 <a class="btn" href="https://hb.afl.rakuten.co.jp/hgc/59879137.1c0db6dc.16ad2b43.d810f6f4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fricoro%2Fc-ca-8%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fricoro%2Fc-ca-8%2F" target="_blank" rel="noopener sponsored">楽天市場で見る</a>
 </div>
-<div style="background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px">
-<div style="font-size:12px;color:var(--green);font-weight:800">まとめ買い・送料無料</div>
-<div style="font-weight:800;margin:6px 0">名古屋市指定ごみ袋 資源45L 600枚（CA-14）</div>
-<div style="font-size:13px;color:var(--muted)">ケミカルジャパン。10枚入×60冊・厚さ0.03mm。1枚あたり約23.3円。</div>
-<div style="font-size:18px;font-weight:900;margin-top:8px">13,970円<span style="font-size:12px;font-weight:400">（税込）</span></div>
-<div style="font-size:12px;color:var(--muted)">楽天市場・リコロshop</div>
+<div class="goods-card">
+<img src="https://tshop.r10s.jp/ricoro/cabinet/ikou_20100202_001/img10262783683.jpg?_ex=600x600" alt="名古屋市指定ごみ袋 資源45L 600枚（CA-14）" loading="lazy">
+<div class="goods-label">まとめ買い・送料無料</div>
+<div class="goods-name">名古屋市指定ごみ袋 資源45L 600枚（CA-14）</div>
+<div class="goods-desc">ケミカルジャパン。10枚入×60冊・厚さ0.03mm。1枚あたり約23.3円。</div>
+<div class="goods-price">13,970円<small>（税込）</small></div>
+<div class="goods-shop">楽天市場・リコロshop</div>
 <a class="btn" href="https://hb.afl.rakuten.co.jp/hgc/59879137.1c0db6dc.16ad2b43.d810f6f4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fricoro%2Fc-ca-14%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fricoro%2Fc-ca-14%2F" target="_blank" rel="noopener sponsored">楽天市場で見る</a>
 </div>
-<div style="background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px">
-<div style="font-size:12px;color:var(--green);font-weight:800">搬出用・送料無料</div>
-<div style="font-weight:800;margin:6px 0">軍手 作業用手袋 綿混 12双（コーナン PROACT）</div>
-<div style="font-size:13px;color:var(--muted)">粗大ごみの搬出・運搬時の手の保護に。引っ越しや大掃除にも。</div>
-<div style="font-size:18px;font-weight:900;margin-top:8px">950円<span style="font-size:12px;font-weight:400">（税込）</span></div>
-<div style="font-size:12px;color:var(--muted)">楽天市場・コーナンeショップ</div>
-<a class="btn" href="https://hb.afl.rakuten.co.jp/hgc/59879137.1c0db6dc.16ad2b43.d810f6f4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkohnan-eshop%2F4522831009992%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fkohnan-eshop%2F4522831009992%2F" target="_blank" rel="noopener sponsored">楽天市場で見る</a>
+<div class="goods-card">
+<img src="https://tshop.r10s.jp/webbymono/cabinet/m04997472/4956668050436.jpg?downsize=600:*" alt="ミタニ すべり止め軍手 12双入り" loading="lazy">
+<div class="goods-label">搬出用・12双</div>
+<div class="goods-name">ミタニ すべり止め軍手 12双入り</div>
+<div class="goods-desc">粗大ごみの搬出・運搬時の手の保護に。すべり止め付き。</div>
+<div class="goods-price">1,025円<small>（税込）＋送料647円</small></div>
+<div class="goods-shop">楽天市場・mono（3,980円以上で送料無料）</div>
+<a class="btn" href="https://hb.afl.rakuten.co.jp/hgc/59879137.1c0db6dc.16ad2b43.d810f6f4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fwebbymono%2F50482073%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fwebbymono%2F50482073%2F" target="_blank" rel="noopener sponsored">楽天市場で見る</a>
 </div>
-<div style="background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px">
-<div style="font-size:12px;color:var(--green);font-weight:800">ゴミ箱の臭い対策</div>
-<div style="font-weight:800;margin:6px 0">クレハ キチントさん ダストマン 消臭シート</div>
-<div style="font-size:13px;color:var(--muted)">ゴミ箱のフタ裏に貼るだけ。効果は約2か月。レビュー21件・評価4.43。</div>
-<div style="font-size:14px;font-weight:800;margin-top:8px">価格はリンク先で確認</div>
-<div style="font-size:12px;color:var(--muted)">楽天市場・NKショップ</div>
+<div class="goods-card">
+<img src="https://image.rakuten.co.jp/nk-shop-2023/cabinet/09907746/11636918/imgrc0111774824.jpg" alt="クレハ ダストマン消臭シート" loading="lazy">
+<div class="goods-label">ゴミ箱の消臭に</div>
+<div class="goods-name">クレハ ダストマン消臭シート</div>
+<div class="goods-desc">ゴミ箱に貼る活性炭の消臭シート（1枚）。生ごみの臭い対策に。</div>
+<div class="goods-price"><span style="font-size:15px">価格はリンク先で確認</span></div>
+<div class="goods-shop">楽天市場・NKショップ</div>
 <a class="btn" href="https://hb.afl.rakuten.co.jp/hgc/59879137.1c0db6dc.16ad2b43.d810f6f4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnk-shop-2023%2Fkureha-dustman-sheet%2F&m=https%3A%2F%2Fitem.rakuten.co.jp%2Fnk-shop-2023%2Fkureha-dustman-sheet%2F" target="_blank" rel="noopener sponsored">楽天市場で見る</a>
 </div>
 </div>
 </section>
+
 
 
 <section id="carryin">
@@ -779,9 +799,10 @@ function render(){
     var okKw=(!kw||it.name.indexOf(kw)>-1||it.cat.indexOf(kw)>-1||it.desc.indexOf(kw)>-1);
     return okCat&&okKw;
   });
-  var ICONS={"タンス":'<rect x="4" y="3" width="16" height="18" rx="1.5"/><line x1="4" y1="9" x2="20" y2="9"/><line x1="4" y1="15" x2="20" y2="15"/><line x1="10" y1="6" x2="14" y2="6"/><line x1="10" y1="12" x2="14" y2="12"/><line x1="10" y1="18" x2="14" y2="18"/>',"ソファー":'<path d="M5 12V8a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v4"/><rect x="3" y="12" width="18" height="6" rx="2"/><line x1="6" y1="21" x2="6" y2="18"/><line x1="18" y1="21" x2="18" y2="18"/>',"ベッド":'<path d="M3 18V6"/><path d="M3 14h18v4"/><path d="M3 14a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2"/><line x1="6" y1="18" x2="6" y2="21"/><line x1="18" y1="18" x2="18" y2="21"/>',"冷蔵庫・冷凍庫":'<rect x="6" y="3" width="12" height="18" rx="1.5"/><line x1="6" y1="10" x2="18" y2="10"/><line x1="9" y1="6" x2="9" y2="8"/><line x1="9" y1="13" x2="9" y2="15"/>',"洗濯機・衣類乾燥機":'<rect x="4" y="3" width="16" height="18" rx="2"/><circle cx="12" cy="14" r="5"/><line x1="7" y1="6.5" x2="10" y2="6.5"/>',"食器棚":'<rect x="5" y="3" width="14" height="18" rx="1"/><line x1="5" y1="9" x2="19" y2="9"/><line x1="12" y1="9" x2="12" y2="21"/><line x1="5" y1="15" x2="19" y2="15"/>',"マットレス":'<rect x="3" y="8" width="18" height="8" rx="3"/><line x1="6" y1="12" x2="8" y2="12"/><line x1="11" y1="12" x2="13" y2="12"/><line x1="16" y1="12" x2="18" y2="12"/>',"自転車":'<circle cx="6" cy="17" r="3.5"/><circle cx="18" cy="17" r="3.5"/><path d="M6 17 9.5 9H15l3 8"/><path d="M9.5 9 8 6.5H5.5"/><path d="M15 9l-1.5-2.5h-2"/>',"机":'<path d="M3 8h18"/><path d="M5 8v12M19 8v12"/><path d="M5 12h7v4H5z"/>',"テレビ":'<rect x="3" y="5" width="18" height="12" rx="2"/><line x1="9" y1="21" x2="15" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/>',"エアコン":'<rect x="3" y="7" width="18" height="10" rx="4"/><line x1="7" y1="11" x2="17" y2="11"/><line x1="7" y1="14" x2="13" y2="14"/>',"布団・こたつ布団":'<rect x="4" y="5" width="16" height="6" rx="3"/><rect x="4" y="13" width="16" height="6" rx="3"/>',"じゅうたん・カーペット":'<rect x="3" y="9" width="18" height="7" rx="1"/><circle cx="17" cy="12.5" r="2.5"/><line x1="3" y1="12.5" x2="14.5" y2="12.5"/>',"電子レンジ":'<rect x="3" y="6" width="18" height="12" rx="2"/><line x1="15" y1="6" x2="15" y2="18"/><circle cx="18" cy="9.5" r="1"/><line x1="17" y1="13" x2="19" y2="13"/><line x1="17" y1="15.5" x2="19" y2="15.5"/>',"パソコン":'<rect x="4" y="4" width="16" height="12" rx="1.5"/><path d="M2 20h20"/><line x1="12" y1="16" x2="12" y2="20"/>',"扇風機":'<circle cx="12" cy="9" r="5.5"/><path d="M12 9V4.5"/><path d="M12 9l3.8 2.7"/><path d="M12 9l-3.8 2.7"/><line x1="12" y1="14.5" x2="12" y2="19"/><line x1="8" y1="21" x2="16" y2="21"/>',"掃除機":'<circle cx="8" cy="16" r="4.5"/><path d="M12.5 16H18a2 2 0 0 0 2-2V8"/><path d="M20 8V5"/>',"本棚":'<rect x="4" y="3" width="16" height="18" rx="1"/><line x1="4" y1="9" x2="20" y2="9"/><line x1="4" y1="15" x2="20" y2="15"/><line x1="9" y1="6" x2="9" y2="9"/><line x1="13" y1="5" x2="13" y2="9"/><line x1="8" y1="12" x2="8" y2="15"/><line x1="14" y1="11" x2="14" y2="15"/>',"電気こたつ":'<rect x="3" y="8" width="18" height="3" rx="1"/><path d="M5 11h14l-1 4H6z"/><line x1="7" y1="15" x2="7" y2="20"/><line x1="17" y1="15" x2="17" y2="20"/>',"スーツケース":'<rect x="4" y="8" width="16" height="12" rx="2"/><path d="M9 8V6a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2"/><line x1="4" y1="13" x2="20" y2="13"/>',"布団・毛布":'<rect x="4" y="5" width="16" height="6" rx="3"/><rect x="4" y="13" width="16" height="6" rx="3"/>',"布団":'<rect x="4" y="5" width="16" height="6" rx="3"/><rect x="4" y="13" width="16" height="6" rx="3"/>',"カーペット":'<rect x="3" y="9" width="18" height="7" rx="1"/><circle cx="17" cy="12.5" r="2.5"/><line x1="3" y1="12.5" x2="14.5" y2="12.5"/>',"本棚・書棚":'<rect x="4" y="3" width="16" height="18" rx="1"/><line x1="4" y1="9" x2="20" y2="9"/><line x1="4" y1="15" x2="20" y2="15"/><line x1="9" y1="6" x2="9" y2="9"/><line x1="13" y1="5" x2="13" y2="9"/><line x1="8" y1="12" x2="8" y2="15"/><line x1="14" y1="11" x2="14" y2="15"/>'}; grid.innerHTML=list.map(function(it){
+  var ICONS={"タンス":'<rect x="4" y="3" width="16" height="18" rx="1.5"/><line x1="4" y1="9" x2="20" y2="9"/><line x1="4" y1="15" x2="20" y2="15"/><line x1="10" y1="6" x2="14" y2="6"/><line x1="10" y1="12" x2="14" y2="12"/><line x1="10" y1="18" x2="14" y2="18"/>',"ソファー":'<path d="M5 12V8a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v4"/><rect x="3" y="12" width="18" height="6" rx="2"/><line x1="6" y1="21" x2="6" y2="18"/><line x1="18" y1="21" x2="18" y2="18"/>',"ベッド":'<path d="M3 18V6"/><path d="M3 14h18v4"/><path d="M3 14a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2"/><line x1="6" y1="18" x2="6" y2="21"/><line x1="18" y1="18" x2="18" y2="21"/>',"冷蔵庫・冷凍庫":'<rect x="6" y="3" width="12" height="18" rx="1.5"/><line x1="6" y1="10" x2="18" y2="10"/><line x1="9" y1="6" x2="9" y2="8"/><line x1="9" y1="13" x2="9" y2="15"/>',"洗濯機・衣類乾燥機":'<rect x="4" y="3" width="16" height="18" rx="2"/><circle cx="12" cy="14" r="5"/><line x1="7" y1="6.5" x2="10" y2="6.5"/>',"食器棚":'<rect x="5" y="3" width="14" height="18" rx="1"/><line x1="5" y1="9" x2="19" y2="9"/><line x1="12" y1="9" x2="12" y2="21"/><line x1="5" y1="15" x2="19" y2="15"/>',"マットレス":'<rect x="3" y="8" width="18" height="8" rx="3"/><line x1="6" y1="12" x2="8" y2="12"/><line x1="11" y1="12" x2="13" y2="12"/><line x1="16" y1="12" x2="18" y2="12"/>',"自転車":'<circle cx="6" cy="17" r="3.5"/><circle cx="18" cy="17" r="3.5"/><path d="M6 17 9.5 9H15l3 8"/><path d="M9.5 9 8 6.5H5.5"/><path d="M15 9l-1.5-2.5h-2"/>',"机":'<path d="M3 8h18"/><path d="M5 8v12M19 8v12"/><path d="M5 12h7v4H5z"/>',"テレビ":'<rect x="3" y="5" width="18" height="12" rx="2"/><line x1="9" y1="21" x2="15" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/>',"エアコン":'<rect x="3" y="7" width="18" height="10" rx="4"/><line x1="7" y1="11" x2="17" y2="11"/><line x1="7" y1="14" x2="13" y2="14"/>',"布団・こたつ布団":'<rect x="4" y="5" width="16" height="6" rx="3"/><rect x="4" y="13" width="16" height="6" rx="3"/>',"じゅうたん・カーペット":'<rect x="3" y="9" width="18" height="7" rx="1"/><circle cx="17" cy="12.5" r="2.5"/><line x1="3" y1="12.5" x2="14.5" y2="12.5"/>',"電子レンジ":'<rect x="3" y="6" width="18" height="12" rx="2"/><line x1="15" y1="6" x2="15" y2="18"/><circle cx="18" cy="9.5" r="1"/><line x1="17" y1="13" x2="19" y2="13"/><line x1="17" y1="15.5" x2="19" y2="15.5"/>',"パソコン":'<rect x="4" y="4" width="16" height="12" rx="1.5"/><path d="M2 20h20"/><line x1="12" y1="16" x2="12" y2="20"/>',"扇風機":'<circle cx="12" cy="9" r="5.5"/><path d="M12 9V4.5"/><path d="M12 9l3.8 2.7"/><path d="M12 9l-3.8 2.7"/><line x1="12" y1="14.5" x2="12" y2="19"/><line x1="8" y1="21" x2="16" y2="21"/>',"掃除機":'<circle cx="8" cy="16" r="4.5"/><path d="M12.5 16H18a2 2 0 0 0 2-2V8"/><path d="M20 8V5"/>',"本棚":'<rect x="4" y="3" width="16" height="18" rx="1"/><line x1="4" y1="9" x2="20" y2="9"/><line x1="4" y1="15" x2="20" y2="15"/><line x1="9" y1="6" x2="9" y2="9"/><line x1="13" y1="5" x2="13" y2="9"/><line x1="8" y1="12" x2="8" y2="15"/><line x1="14" y1="11" x2="14" y2="15"/>',"電気こたつ":'<rect x="3" y="8" width="18" height="3" rx="1"/><path d="M5 11h14l-1 4H6z"/><line x1="7" y1="15" x2="7" y2="20"/><line x1="17" y1="15" x2="17" y2="20"/>',"スーツケース":'<rect x="4" y="8" width="16" height="12" rx="2"/><path d="M9 8V6a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2"/><line x1="4" y1="13" x2="20" y2="13"/>',"布団・毛布":'<rect x="4" y="5" width="16" height="6" rx="3"/><rect x="4" y="13" width="16" height="6" rx="3"/>',"布団":'<rect x="4" y="5" width="16" height="6" rx="3"/><rect x="4" y="13" width="16" height="6" rx="3"/>',"カーペット":'<rect x="3" y="9" width="18" height="7" rx="1"/><circle cx="17" cy="12.5" r="2.5"/><line x1="3" y1="12.5" x2="14.5" y2="12.5"/>',"本棚・書棚":'<rect x="4" y="3" width="16" height="18" rx="1"/><line x1="4" y1="9" x2="20" y2="9"/><line x1="4" y1="15" x2="20" y2="15"/><line x1="9" y1="6" x2="9" y2="9"/><line x1="13" y1="5" x2="13" y2="9"/><line x1="8" y1="12" x2="8" y2="15"/><line x1="14" y1="11" x2="14" y2="15"/>'}; var PAGES={"タンス":"/aichi/nagoya/tansu/","自転車":"/aichi/nagoya/jitensha/","ソファー":"/aichi/nagoya/sofa/","ベッド":"/aichi/nagoya/beddo/","布団・こたつ布団":"/aichi/nagoya/futon/"};
+  grid.innerHTML=list.map(function(it){
     var ng=it.cat==='出せない';
-    return '<article class="card'+(ng?' ng':'')+'"><div class="card-top"><div class="card-name"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+(ICONS[it.name]||'')+'</svg><h3>'+it.name+'</h3></div><span class="cat '+(ng?'badge-ng':'')+'">'+it.cat+'</span></div><div class="fee">'+it.fee+(it.feeNote?' <small>'+it.feeNote+'</small>':'')+'</div><p>'+it.desc+'</p><div class="note">'+it.note+'</div></article>';
+    return '<article class="card'+(ng?' ng':'')+'"><div class="card-top"><div class="card-name"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+(ICONS[it.name]||'')+'</svg><h3>'+it.name+'</h3></div><span class="cat '+(ng?'badge-ng':'')+'">'+it.cat+'</span></div><div class="fee">'+it.fee+(it.feeNote?' <small>'+it.feeNote+'</small>':'')+'</div><p>'+it.desc+'</p><div class="note">'+it.note+'</div>'+(PAGES[it.name]?'<a class="card-link" href="'+PAGES[it.name]+'">この品目の詳しい出し方 →</a>':'')+'</article>';
   }).join('');
   empty.style.display=list.length?'none':'block';
   grid.style.display=list.length?'grid':'none';
