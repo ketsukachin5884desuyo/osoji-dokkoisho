@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>http://osoji.dokkoisho.com/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-05</lastmod>
   </url>
   <url>
     <loc>http://osoji.dokkoisho.com/aichi/nagoya/</loc>
@@ -27,6 +27,10 @@
   <url>
     <loc>http://osoji.dokkoisho.com/tokyo/nerima/</loc>
     <lastmod>2026-12-04</lastmod>
+  </url>
+  <url>
+    <loc>http://osoji.dokkoisho.com/tokyo/ota/</loc>
+    <lastmod>2026-12-05</lastmod>
   </url>
   <url>
     <loc>http://osoji.dokkoisho.com/aichi/nagoya/tansu/</loc>
