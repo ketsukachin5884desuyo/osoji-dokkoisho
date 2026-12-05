@@ -1,63 +1,71 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>http://osoji.dokkoisho.com/</loc>
+    <loc>https://osoji.dokkoisho.com/</loc>
     <lastmod>2026-12-05</lastmod>
   </url>
   <url>
-    <loc>http://osoji.dokkoisho.com/aichi/nagoya/</loc>
+    <loc>https://osoji.dokkoisho.com/aichi/nagoya/</loc>
     <lastmod>2026-11-23</lastmod>
   </url>
   <url>
-    <loc>http://osoji.dokkoisho.com/kanagawa/yokohama/</loc>
+    <loc>https://osoji.dokkoisho.com/kanagawa/yokohama/</loc>
     <lastmod>2026-11-22</lastmod>
   </url>
   <url>
-    <loc>http://osoji.dokkoisho.com/osaka/osaka/</loc>
+    <loc>https://osoji.dokkoisho.com/osaka/osaka/</loc>
     <lastmod>2026-11-22</lastmod>
   </url>
   <url>
-    <loc>http://osoji.dokkoisho.com/hokkaido/sapporo/</loc>
+    <loc>https://osoji.dokkoisho.com/hokkaido/sapporo/</loc>
     <lastmod>2026-11-22</lastmod>
   </url>
   <url>
-    <loc>http://osoji.dokkoisho.com/tokyo/setagaya/</loc>
+    <loc>https://osoji.dokkoisho.com/tokyo/setagaya/</loc>
     <lastmod>2026-11-27</lastmod>
   </url>
   <url>
-    <loc>http://osoji.dokkoisho.com/tokyo/nerima/</loc>
+    <loc>https://osoji.dokkoisho.com/tokyo/nerima/</loc>
     <lastmod>2026-12-04</lastmod>
   </url>
   <url>
-    <loc>http://osoji.dokkoisho.com/tokyo/ota/</loc>
+    <loc>https://osoji.dokkoisho.com/tokyo/ota/</loc>
     <lastmod>2026-12-05</lastmod>
   </url>
   <url>
-    <loc>http://osoji.dokkoisho.com/tokyo/adachi/</loc>
+    <loc>https://osoji.dokkoisho.com/tokyo/adachi/</loc>
     <lastmod>2026-12-05</lastmod>
   </url>
   <url>
-    <loc>http://osoji.dokkoisho.com/tokyo/edogawa/</loc>
+    <loc>https://osoji.dokkoisho.com/tokyo/edogawa/</loc>
     <lastmod>2026-12-05</lastmod>
   </url>
   <url>
-    <loc>http://osoji.dokkoisho.com/aichi/nagoya/tansu/</loc>
+    <loc>https://osoji.dokkoisho.com/aichi/nagoya/tansu/</loc>
     <lastmod>2026-11-23</lastmod>
   </url>
   <url>
-    <loc>http://osoji.dokkoisho.com/aichi/nagoya/jitensha/</loc>
+    <loc>https://osoji.dokkoisho.com/aichi/nagoya/jitensha/</loc>
     <lastmod>2026-11-23</lastmod>
   </url>
   <url>
-    <loc>http://osoji.dokkoisho.com/aichi/nagoya/sofa/</loc>
+    <loc>https://osoji.dokkoisho.com/aichi/nagoya/sofa/</loc>
     <lastmod>2026-11-23</lastmod>
   </url>
   <url>
-    <loc>http://osoji.dokkoisho.com/aichi/nagoya/beddo/</loc>
+    <loc>https://osoji.dokkoisho.com/aichi/nagoya/beddo/</loc>
     <lastmod>2026-11-23</lastmod>
   </url>
   <url>
-    <loc>http://osoji.dokkoisho.com/aichi/nagoya/futon/</loc>
+    <loc>https://osoji.dokkoisho.com/aichi/nagoya/futon/</loc>
     <lastmod>2026-11-23</lastmod>
+  </url>
+  <url>
+    <loc>https://osoji.dokkoisho.com/search/</loc>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://osoji.dokkoisho.com/about/</loc>
+    <lastmod>2026-12-05</lastmod>
   </url>
 </urlset>
