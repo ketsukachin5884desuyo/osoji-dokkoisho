@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: http://osoji.dokkoisho.com/sitemap.xml
+Sitemap: https://osoji.dokkoisho.com/sitemap.xml
