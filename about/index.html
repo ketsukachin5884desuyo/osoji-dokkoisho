@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:,">
+<title>運営者情報・このサイトについて｜ごみの出し方ナビ</title>
+<meta name="description" content="ごみの出し方ナビの運営者情報と編集方針。掲載情報は各市区町村の公式情報で確認したものだけを載せています。">
+<link rel="canonical" href="https://osoji.dokkoisho.com/about/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;800;900&family=Noto+Serif+JP:wght@700;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f6f7f3; --surface:#ffffff; --surface2:#eef3ec; --ink:#1a2e22; --muted:#5b6b60; --line:#dde5da;
+  --green:#166534; --green2:#15803d; --teal:#0f766e; --amber:#92400e; --amber-bg:#fef3c7; --amber-line:#f59e0b;
+  --red:#991b1b; --red-bg:#fef2f2; --blue:#1e40af; --blue-bg:#eff6ff;
+  --shadow:0 10px 30px rgba(22,101,52,.08);
+}
+@media (prefers-color-scheme: dark){
+  :root{ --bg:#0f1712; --surface:#16211a; --surface2:#1c2b21; --ink:#e6efe8; --muted:#a7b8ab; --line:#2a3d30; --green:#4ade80; --green2:#22c55e; --amber-bg:#451a03; --amber:#fbbf24; --red-bg:#450a0a; --red:#fca5a5; --blue-bg:#172554; --blue:#93c5fd; --shadow:0 10px 30px rgba(0,0,0,.35);}
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Noto Sans JP",system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.75}
+a{color:var(--green);text-decoration:underline;text-underline-offset:3px}
+button,[role="button"],select,summary,input:not([type="checkbox"]){min-height:44px}
+.topbar{position:sticky;top:0;z-index:20;background:color-mix(in srgb, var(--surface) 92%, transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.topbar-inner{max-width:1120px;margin:0 auto;padding:10px 16px;display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.brand{font-weight:900;letter-spacing:.02em;font-size:15px;display:flex;align-items:center;gap:10px}
+.brand-badge{width:36px;height:36px;border-radius:10px;background:var(--green);color:#fff;display:grid;place-items:center;font-size:18px;flex:none}
+.nav{display:flex;gap:4px;flex-wrap:wrap}
+.nav a{color:var(--ink);text-decoration:none;font-size:13px;font-weight:700;padding:10px 10px;border-radius:999px}
+.nav a:hover{background:var(--surface2)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 16px 64px}
+.hero{padding:28px 0 10px}
+.hero-grid{display:grid;grid-template-columns:1.35fr .65fr;gap:20px}
+@media(max-width:820px){.hero-grid{grid-template-columns:1fr}}
+.eyebrow{display:inline-flex;gap:8px;align-items:center;background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:6px 12px;font-size:12px;font-weight:800;letter-spacing:.06em}
+h1{font-family:"Noto Serif JP",serif;font-size:clamp(30px,5vw,52px);line-height:1.15;margin:16px 0 12px;letter-spacing:-.02em}
+h1 em{font-style:normal;color:var(--green)}
+.lead{font-size:17px;color:var(--muted);max-width:680px;margin:0}
+.alert{margin-top:20px;background:var(--amber-bg);border:1px solid var(--amber-line);border-left:6px solid var(--amber-line);border-radius:14px;padding:16px 18px}
+.alert strong{color:var(--amber)}
+.alert p{margin:6px 0 0;font-size:14px}
+
+@media(max-width:560px){}
+
+
+
+
+
+
+.side{background:var(--green);color:#fff;border-radius:20px;padding:22px}
+@media (prefers-color-scheme: dark){.side{background:#14532d}}
+.side h3{margin:0 0 12px;font-size:16px}
+.side dl{margin:0}
+.side dt{font-size:12px;opacity:.85;font-weight:700;letter-spacing:.05em}
+.side dd{margin:2px 0 14px;font-size:18px;font-weight:900;line-height:1.4}
+.side dd small{font-size:13px;font-weight:500;opacity:.9}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:22px 0}
+@media(max-width:820px){.stats{grid-template-columns:repeat(2,1fr)}}
+.stat{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:16px}
+.stat .num{font-size:24px;font-weight:900;line-height:1}
+.stat .label{font-size:12px;color:var(--muted);font-weight:700;margin-top:6px}
+section{margin-top:42px}
+.sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:14px}
+h2{font-size:26px;line-height:1.3;margin:0;letter-spacing:-.01em}
+.sec-head p{margin:0;color:var(--muted);font-size:14px;max-width:560px}
+.searchbox{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:16px;box-shadow:var(--shadow)}
+.searchrow{display:flex;gap:10px;flex-wrap:wrap}
+.searchrow input{flex:1;min-width:220px;border:1px solid var(--line);border-radius:999px;padding:12px 16px;font-size:16px;background:var(--bg);color:var(--ink)}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.chip{border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:10px 14px;font-weight:800;font-size:13px;cursor:pointer;min-height:44px}
+.chip.active{background:var(--green);color:#fff;border-color:var(--green)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:16px}
+@media(max-width:900px){.grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.grid{grid-template-columns:1fr}}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:18px;display:flex;flex-direction:column;gap:8px}
+.card-top{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}
+.card h3{margin:0;font-size:18px}
+.cat{font-size:11px;font-weight:900;letter-spacing:.06em;background:var(--surface2);padding:5px 8px;border-radius:999px;white-space:nowrap}
+.fee{font-size:22px;font-weight:900;color:var(--green)}
+.fee small{font-size:13px;color:var(--muted);font-weight:700}
+.card p{margin:0;font-size:13.5px;color:var(--muted)}
+.card .note{font-size:12.5px;background:var(--surface2);border-radius:10px;padding:10px}
+.badge-ng{color:var(--red);background:var(--red-bg);border:1px solid #fecaca}
+.card.ng{border-color:#fecaca;background:var(--red-bg)}
+.card.ng .fee{color:var(--red);font-size:16px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+@media(max-width:820px){.steps{grid-template-columns:1fr}}
+.step{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:20px}
+.step-num{width:40px;height:40px;border-radius:50%;background:var(--green);color:#fff;display:grid;place-items:center;font-weight:900;margin-bottom:10px}
+.step h3{margin:0 0 8px;font-size:17px}
+.step p,.step li{font-size:14px;color:var(--muted)}
+.step ul{margin:8px 0;padding-left:18px}
+.fee-table{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.fee-table th,.fee-table td{padding:13px 14px;text-align:left;border-bottom:1px solid var(--line);font-size:14px;vertical-align:top}
+.fee-table th{background:var(--surface2);font-size:12px;letter-spacing:.05em}
+.fee-table tr:last-child td{border-bottom:none}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media(max-width:820px){.two{grid-template-columns:1fr}}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:20px}
+.panel h3{margin-top:0}
+.panel p,.panel li{font-size:14px;color:var(--muted)}
+.rank-list{list-style:none;margin:0;padding:0}
+.rank-list li{display:flex;gap:12px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line);font-size:14px}
+.rank-list li:last-child{border:none}
+.rank{width:32px;height:32px;border-radius:50%;background:var(--surface2);display:grid;place-items:center;font-weight:900;font-size:13px;flex:none}
+.rank.top{background:var(--green);color:#fff}
+.rank-list b{margin-left:auto;font-variant-numeric:tabular-nums;white-space:nowrap}
+.callout{background:var(--blue-bg);border:1px solid color-mix(in srgb, var(--blue) 25%, transparent);border-radius:16px;padding:16px 18px;font-size:14px}
+details{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:6px 16px;margin-bottom:10px}
+summary{font-weight:800;cursor:pointer;padding:10px 0}
+details p{font-size:14px;color:var(--muted)}
+.sources{font-size:12.5px;color:var(--muted)}
+.sources li{margin-bottom:6px;word-break:break-all}
+footer{margin-top:48px;border-top:1px solid var(--line);padding-top:20px;font-size:12.5px;color:var(--muted)}
+.empty{display:none;background:var(--surface);border:1px dashed var(--line);border-radius:16px;padding:24px;text-align:center;color:var(--muted)}
+/* --- 広告枠・見本（実際の広告コードなし） --- */
+.ad-sample{border:2px dashed #94a89a;border-radius:14px;background:repeating-linear-gradient(45deg,var(--surface) 0 14px,var(--surface2) 14px 28px);color:var(--muted);text-align:center;padding:18px 16px;position:relative}
+.ad-sample .ad-tag{display:inline-block;background:var(--ink);color:var(--bg);font-size:11px;font-weight:900;letter-spacing:.08em;padding:4px 10px;border-radius:999px;margin-bottom:8px}
+.ad-sample .ad-title{font-weight:900;color:var(--ink);font-size:15px;line-height:1.4}
+.ad-sample .ad-size{font-size:12px;font-weight:700;letter-spacing:.04em;margin-top:2px}
+.ad-sample .ad-note{font-size:12px;line-height:1.6;margin:8px auto 0;max-width:560px}
+.ad-top{margin:18px 0 4px;min-height:110px;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.ad-inarticle{margin:28px 0 4px;min-height:120px;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.side-col{display:flex;flex-direction:column;gap:14px;min-width:0}
+.ad-side{min-height:250px;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.aff-sample{border:2px dashed var(--amber-line);background:var(--amber-bg);border-radius:18px;padding:20px;margin-top:16px}
+.aff-head{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:8px}
+.aff-pr{background:var(--ink);color:#fff;font-size:11px;font-weight:900;letter-spacing:.08em;padding:4px 9px;border-radius:6px}
+.aff-tag{font-size:11px;font-weight:900;letter-spacing:.06em;color:var(--amber);border:1px solid var(--amber-line);padding:4px 9px;border-radius:999px;background:var(--surface)}
+.aff-sample h3{margin:4px 0 8px;font-size:19px;line-height:1.4;color:var(--ink)}
+.aff-sample p{font-size:14px;color:var(--muted);margin:0 0 10px}
+.aff-fakebtn{display:flex;align-items:center;justify-content:center;width:100%;min-height:48px;border:2px dashed var(--muted);border-radius:999px;font-weight:900;font-size:14px;color:var(--muted);background:var(--surface);text-align:center;padding:10px 14px;cursor:not-allowed}
+.aff-note{font-size:12px;color:var(--muted);margin-top:12px;line-height:1.7;border-top:1px dashed color-mix(in srgb, var(--amber-line) 60%, transparent);padding-top:10px}
+/* 見本広告クリエイティブ（架空・リンクなし） */
+.mock-ad{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 16px;text-align:left;width:100%;margin-top:12px}
+.mock-ad-head{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:6px}
+.mock-label{font-size:10px;font-weight:900;letter-spacing:.08em;border:1px solid var(--line);color:var(--muted);padding:2px 7px;border-radius:4px;background:var(--surface2);white-space:nowrap}
+.mock-brand{font-size:11px;color:var(--muted);font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mock-title{color:var(--blue);font-weight:800;font-size:15.5px;line-height:1.45}
+.mock-desc{font-size:12.5px;color:var(--muted);line-height:1.65;margin-top:4px}
+.mock-foot{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:10px;flex-wrap:wrap}
+.mock-domain{font-size:11px;color:var(--green);font-weight:700}
+.mock-cta{font-size:12px;font-weight:900;border:1.5px dashed var(--muted);color:var(--muted);border-radius:999px;padding:6px 12px;background:var(--bg);white-space:nowrap}
+.mock-row{display:grid;grid-template-columns:1fr 1fr;gap:10px;width:100%}
+@media(max-width:560px){.mock-row{grid-template-columns:1fr}}
+.mock-row .mock-ad{margin-top:12px}
+/* 関連用品コーナー */
+.shop-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:14px}
+@media(max-width:900px){.shop-grid{grid-template-columns:1fr}}
+.shop-card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px;display:flex;flex-direction:column;gap:8px}
+.shop-card h3{margin:0;font-size:16px;line-height:1.45}
+.shop-card p{margin:0;font-size:13.5px;color:var(--muted)}
+.shop-status{font-size:11px;font-weight:900;letter-spacing:.05em;padding:5px 9px;border-radius:999px;background:var(--amber-bg);color:var(--amber);border:1px solid var(--amber-line);align-self:flex-start}
+.shop-status.ok{background:var(--surface2);color:var(--green);border-color:var(--line)}
+.shop-fakebtn{margin-top:auto;display:flex;align-items:center;justify-content:center;min-height:44px;border:2px dashed var(--muted);border-radius:999px;font-weight:900;font-size:13px;color:var(--muted);background:var(--bg);text-align:center;padding:8px 12px;cursor:not-allowed}
+/* --- 地域展開 --- */
+.crumb{display:flex;gap:8px;flex-wrap:wrap;align-items:center;font-size:12.5px;color:var(--muted);font-weight:700;margin-bottom:12px}
+.crumb code,.path{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12px;background:var(--surface2);border:1px solid var(--line);border-radius:6px;padding:2px 7px;word-break:break-all;color:var(--ink)}
+.crumb .here{color:var(--green);font-weight:900}
+.brand small{display:block;font-size:11px;color:var(--muted);font-weight:700;letter-spacing:.02em}
+.area-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:16px}
+@media(max-width:820px){.area-grid{grid-template-columns:1fr}}
+.area{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:18px}
+.area h3{margin:0 0 4px;font-size:16px}
+.area h3 span{font-size:12px;color:var(--muted);font-weight:700}
+.area p{font-size:13px;color:var(--muted);margin:6px 0 10px}
+.muni-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+.muni-list li{display:flex;gap:10px;align-items:flex-start;justify-content:space-between;border-top:1px solid var(--line);padding-top:8px;font-size:13.5px}
+.muni-list li:first-child{border-top:none;padding-top:0}
+.muni-name{font-weight:800;white-space:nowrap}
+.muni-status{font-size:11px;font-weight:900;letter-spacing:.04em;padding:4px 8px;border-radius:999px;background:var(--surface2);color:var(--muted);white-space:nowrap}
+.muni-status.live{background:var(--green);color:#fff}
+.muni-status.next{background:var(--amber-bg);color:var(--amber);border:1px solid var(--amber-line)}
+.layers{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:16px}
+@media(max-width:820px){.layers{grid-template-columns:1fr}}
+.layer{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:20px}
+.layer .layer-tag{font-size:11px;font-weight:900;letter-spacing:.06em;color:var(--green)}
+.layer h3{margin:6px 0 8px;font-size:18px}
+.layer p,.layer li{font-size:13.5px;color:var(--muted)}
+.layer ul{margin:8px 0;padding-left:18px}
+.layer .count{font-size:30px;font-weight:900;line-height:1;color:var(--green)}
+.tail-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:14px}
+@media(max-width:900px){.tail-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:420px){.tail-grid{grid-template-columns:1fr}}
+.tail{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px;font-size:13px}
+.tail b{display:block;font-size:14px}
+.tail .ic{width:22px;height:22px;vertical-align:-5px;margin-right:6px;color:var(--green)}
+.tail .no{font-size:11px;font-weight:900;color:var(--green)}
+.tail .path{display:inline-block;margin-top:6px}
+.fig{margin:18px 0 0;border-radius:18px;overflow:hidden;border:1px solid var(--line);background:var(--surface)}
+.fig img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover}
+.fig.tall img{aspect-ratio:16/7}
+.fig figcaption{font-size:12px;color:var(--muted);padding:8px 14px}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:start}
+@media(max-width:820px){.split{grid-template-columns:1fr}}
+.split .fig{margin-top:0}
+ul.tight{margin:8px 0;padding-left:20px}
+ul.tight li{margin-bottom:5px}
+.taglist{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+.taglist span{font-size:12.5px;font-weight:700;background:var(--surface2);border:1px solid var(--line);border-radius:999px;padding:5px 11px}
+
+.searchbox{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px;box-shadow:var(--shadow);margin:18px 0}
+.searchbox input{width:100%;font-size:17px;padding:12px 14px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink)}
+.result-item{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:10px 0}
+.result-item a{font-weight:800;font-size:17px}
+.result-item p{margin:6px 0 0;color:var(--muted);font-size:14px}
+.tag{display:inline-block;font-size:12px;font-weight:700;background:var(--surface2);border-radius:999px;padding:2px 10px;margin-right:6px}
+.info-table{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.info-table th,.info-table td{border-bottom:1px solid var(--line);padding:12px 14px;text-align:left;vertical-align:top;font-size:15px}
+.info-table th{background:var(--surface2);width:9em;white-space:nowrap}
+</style>
+</head>
+<body>
+<header class="topbar"><div class="topbar-inner">
+<div class="brand"><span class="brand-badge">♻</span><span>ごみの出し方ナビ<small>osoji.dokkoisho.com ・ 全国の市区町村別</small></span></div>
+<nav class="nav" aria-label="サイト案内">
+<a href="/">トップ</a><a href="/aichi/nagoya/">名古屋市</a><a href="/kanagawa/yokohama/">横浜市</a><a href="/osaka/osaka/">大阪市</a><a href="/hokkaido/sapporo/">札幌市</a><a href="/search/">サイト内検索</a><a href="/about/">運営者情報</a>
+</nav></div></header>
+<div class="wrap">
+
+<div class="hero"><div>
+<nav class="crumb" aria-label="サイト内の位置"><a href="/">トップ</a><span aria-hidden="true">›</span><span class="here">運営者情報・このサイトについて</span></nav>
+<h1>運営者情報・<em>このサイトについて</em></h1>
+<p class="lead">「ごみの出し方ナビ」は、市区町村ごとに異なる粗大ごみ・ごみ分別のルールを、各市区町村の公式ページで確認しながら整理して紹介するサイトです。</p>
+</div></div>
+<section>
+<h2>編集方針</h2>
+<ul>
+<li>手数料・申し込み方法・締切・自己搬入などの情報は、各市区町村の公式情報で確認したものだけを掲載し、確認日を添えます。</li>
+<li>公式情報で確認できない項目は推測で書かず、その旨を注記します。</li>
+<li>制度や料金は変わることがあります。申し込みの前には、必ず各市区町村の公式ページで最新情報を確認してください。</li>
+</ul>
+<h2>アフィリエイト広告について</h2>
+<p>当サイトの一部のページには、アフィリエイトプログラムによる商品・サービスのリンク（PR表記のあるもの）があります。リンクを経由して申し込みや購入があった場合、当サイトの運営者に報酬が発生する場合があります。報酬の有無によって、掲載する公式情報の内容を変えることはありません。</p>
+<h2>アクセス解析について</h2>
+<p>当サイトでは、サイトの利用状況を把握するために Cloudflare Web Analytics を使用しています。収集される情報に、個人を特定できる情報は含まれません。</p>
+<h2>免責事項</h2>
+<p>当サイトは各市区町村の公式情報をもとに作成した案内ページで、自治体の公式ページではありません。掲載内容は公式情報で確認していますが、料金や基準は変わることがあります。当サイトの情報を利用したことによる損害等について、当サイトは責任を負いかねます。</p>
+<h2>運営者情報</h2>
+<table class="info-table">
+<tr><th>サイト名</th><td>ごみの出し方ナビ</td></tr>
+<tr><th>運営者</th><td>ごみの出し方ナビ 運営者</td></tr>
+<tr><th>内容</th><td>市区町村ごとの粗大ごみ・ごみ分別の案内（公式情報の確認と整理）</td></tr>
+<tr><th>お問い合わせ</th><td>お問い合わせや掲載内容の誤りのご指摘については、本ページの運営者情報を窓口として受け付けています。なお、各市区町村のごみ収集そのものに関するお問い合わせには対応できません。各市区町村の公式ページへお問い合わせください。</td></tr>
+</table>
+</section>
+<footer>
+<p>このサイトは各市区町村の公式情報をもとに作成した案内ページです（自治体の公式ページではありません）。料金や基準は変わることがあります。各ページの申込み前に必ず公式ページで最新情報を確認してください。</p>
+<p><a href="/search/">サイト内検索（品目・市区町村から探す）</a>｜<a href="/about/">運営者情報・このサイトについて</a></p>
+<p>運営者：ごみの出し方ナビ 運営者</p>
+</footer>
+</div>
+<!-- Cloudflare Web Analytics --><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "8c3bdfe6c9784e64b2fa926180d30064"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
