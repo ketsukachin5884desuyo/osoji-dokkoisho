@@ -135,6 +135,17 @@ footer{margin-top:48px;border-top:1px solid var(--line);padding-top:20px;font-si
 .aff-sample p{font-size:14px;color:var(--muted);margin:0 0 10px}
 .aff-fakebtn{display:flex;align-items:center;justify-content:center;width:100%;min-height:48px;border:2px dashed var(--muted);border-radius:999px;font-weight:900;font-size:14px;color:var(--muted);background:var(--surface);text-align:center;padding:10px 14px;cursor:not-allowed}
 .aff-note{font-size:12px;color:var(--muted);margin-top:12px;line-height:1.7;border-top:1px dashed color-mix(in srgb, var(--amber-line) 60%, transparent);padding-top:10px}
+.aff-sample .svc{border-top:1px dashed var(--amber-line);padding:14px 0 4px;margin-top:14px}
+.aff-sample .svc-head{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.aff-sample .svc-name{font-size:17px;font-weight:900;color:var(--ink)}
+.aff-sample .svc-area{font-size:11px;font-weight:900;color:var(--green);border:1px solid var(--green);border-radius:999px;padding:3px 9px;background:var(--surface)}
+.aff-sample .svc-chips{display:flex;gap:6px;flex-wrap:wrap;margin-top:9px}
+.aff-sample .chip{display:inline-flex;align-items:center;gap:5px;font-size:12px;font-weight:700;color:var(--green);background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:4px 10px 4px 7px}
+.aff-sample .chip svg{width:17px;height:17px;flex:none}
+.aff-sample .svc-items{font-size:13.5px;color:var(--ink);margin:9px 0 4px}
+.aff-sample .svc-pr{font-size:13px;color:var(--muted);margin:0 0 8px;line-height:1.7}
+.aff-sample .svc-link{margin:0 0 6px;font-size:14px}
+
 /* 見本広告クリエイティブ（架空・リンクなし） */
 .mock-ad{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 16px;text-align:left;width:100%;margin-top:12px}
 .mock-ad-head{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:6px}
@@ -273,7 +284,16 @@ ul.tight li{margin-bottom:5px}
 </ul>
 </nav>
 
-<section id="areas"> <div class="sec-head"><h2>他の地域</h2><p>ほかの地域の出し方もご覧いただけます。</p></div> <div class="area-grid"><div class="area"><ul class="muni-list"> <li><span><span><a class="muni-name" href="/aichi/nagoya/">名古屋市</a>（愛知県）<br><code class="path">/aichi/nagoya/</code></span><span class="muni-status live">公開中</span></span></li> <li><span><span><a class="muni-name" href="/osaka/osaka/">大阪市</a>（大阪府）<br><code class="path">/osaka/osaka/</code></span><span class="muni-status live">公開中</span></span></li> <li><span><span><a class="muni-name" href="/hokkaido/sapporo/">札幌市</a><br><code class="path">/hokkaido/sapporo/</code></span><span class="muni-status live">公開中</span></span></li> </ul></div></div> </section>
+<section id="areas"> <div class="sec-head"><h2>他の地域</h2><p>ほかの地域の出し方もご覧いただけます。</p></div> <div class="area-grid"><div class="area"><ul class="muni-list">
+<li><span><span><a class="muni-name" href="/aichi/nagoya/">名古屋市</a>（愛知県）<br><code class="path">/aichi/nagoya/</code></span><span class="muni-status live">公開中</span></span></li>
+<li><span><span><a class="muni-name" href="/osaka/osaka/">大阪市</a>（大阪府）<br><code class="path">/osaka/osaka/</code></span><span class="muni-status live">公開中</span></span></li>
+<li><span><span><a class="muni-name" href="/hokkaido/sapporo/">札幌市</a>（北海道）<br><code class="path">/hokkaido/sapporo/</code></span><span class="muni-status live">公開中</span></span></li>
+<li><span><span><a class="muni-name" href="/tokyo/setagaya/">世田谷区</a>（東京都）<br><code class="path">/tokyo/setagaya/</code></span><span class="muni-status live">公開中</span></span></li>
+<li><span><span><a class="muni-name" href="/tokyo/nerima/">練馬区</a>（東京都）<br><code class="path">/tokyo/nerima/</code></span><span class="muni-status live">公開中</span></span></li>
+<li><span><span><a class="muni-name" href="/tokyo/ota/">大田区</a>（東京都）<br><code class="path">/tokyo/ota/</code></span><span class="muni-status live">公開中</span></span></li>
+<li><span><span><a class="muni-name" href="/tokyo/adachi/">足立区</a>（東京都）<br><code class="path">/tokyo/adachi/</code></span><span class="muni-status live">公開中</span></span></li>
+<li><span><span><a class="muni-name" href="/tokyo/edogawa/">江戸川区</a>（東京都）<br><code class="path">/tokyo/edogawa/</code></span><span class="muni-status live">公開中</span></span></li>
+</ul></div></div> </section>
 
 <section id="items">
 <div class="sec-head"><h2>粗大ごみの品目を探す</h2><p>横浜市は品目別の料金表をウェブサイトに掲載していないため、このページでは金額を載せていません。申込み時に受付センターから案内される金額でご確認ください。</p></div>
@@ -357,6 +377,7 @@ ul.tight li{margin-bottom:5px}
 <li>出し方：メーカーによるリサイクルが基本</li>
 <li>手続き：PCリサイクルマークの有無で変わります</li>
 </ul>
+<p>メーカー回収のほか、条件によってはパソコンを含む1箱の回収料金が無料になる宅配回収サービスもあります。詳しくは下の<a href="#kaitori">買取・回収のご案内</a>をご覧ください。</p>
 <p><a href="https://www.pc3r.jp/" target="_blank" rel="noopener">パソコン3R推進協会 →</a></p></div>
 </div>
 <div class="panel" style="margin-top:14px"><h3>その他、市が収集しないもの</h3>
@@ -416,23 +437,42 @@ ul.tight li{margin-bottom:5px}
 <details><summary>粗大ごみを持ち込めば安くなりますか？</summary><p>自己搬入の手数料は市が収集する場合と同じで、申込み時に受付センターから案内されます。持ち込みは市内4か所のヤードへ、事前申込みが必要です。</p></details>
 </section>
 
-<section aria-label="関連案内">
-
-
+<section id="kaitori" aria-label="関連案内">
 <div class="aff-sample" role="note" aria-label="関連案内">
 <div class="aff-head"><span class="aff-pr">PR</span><span class="aff-tag">買取・回収のご案内</span></div>
 <h3>捨てる前に — まだ使えるものは買取・回収という選択肢も</h3>
 <p style="font-size:14px;color:var(--muted)">粗大ごみに出す前に、まだ使えるものは買取や回収に出せる場合があります。条件や料金はリンク先でご確認ください。</p>
-<ul class="tight">
-<li><a href="https://px.a8.net/svt/ejp?a8mat=4BIINS+9ICNIA+5Y1K+5YZ76" rel="nofollow">不用品回収無料一括見積もりの「ぽいみつ」</a>
-  <img border="0" width="1" height="1" src="https://www10.a8.net/0.gif?a8mat=4BIINS+9ICNIA+5Y1K+5YZ76" alt=""></li>
-<li><a href="https://px.a8.net/svt/ejp?a8mat=4BIINS+C21EO2+4X26+TR8TE&a8ejpredirect=https%3A%2F%2Fr-cleaning.com%2Funwanted_item%2F%3Faffili8%3DVhfv-s00000022947004" rel="nofollow">FireWorks不用品回収</a>
-<img border="0" width="1" height="1" src="https://www16.a8.net/0.gif?a8mat=4BIINS+C21EO2+4X26+TR8TE" alt=""></li>
-<li><a href="https://px.a8.net/svt/ejp?a8mat=4BIINS+C7EB42+39GM+5MIDPE" rel="nofollow">【遺品整理110番】で無料見積してみる</a>
-  <img border="0" width="1" height="1" src="https://www15.a8.net/0.gif?a8mat=4BIINS+C7EB42+39GM+5MIDPE" alt=""></li>
-<li><a href="//ck.jp.ap.valuecommerce.com/servlet/referral?sid=3789587&pid=892766135" rel="nofollow"><img src="//ad.jp.ap.valuecommerce.com/servlet/gifbanner?sid=3789587&pid=892766135" height="1" width="1" border="0">【国認定】不用PCの宅配便回収<リネットジャパン></a></li>
-<li><a href="//ck.jp.ap.valuecommerce.com/servlet/referral?sid=3789587&pid=892766136" rel="nofollow"><img src="//ad.jp.ap.valuecommerce.com/servlet/gifbanner?sid=3789587&pid=892766136" height="1" width="1" border="0">Yahoo!ショッピング</a></li>
-</ul>
+<div class="svc">
+<div class="svc-head"><span class="svc-name">ぽいみつ</span><span class="svc-area">全国対応</span></div>
+<div class="svc-chips"><span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16"/><path d="M4 12h16"/><path d="M10 8h4M10 16h4"/></svg>家具</span><span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="3" width="10" height="18"/><path d="M7 10h10"/><path d="M9.5 6v1.5M9.5 13v2"/></svg>家電</span><span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11 12 4l8 7"/><path d="M6 9.5V20h12V9.5"/><path d="M10 20v-5h4v5"/></svg>ゴミ屋敷・空き家</span><span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8l8-4 8 4v8l-8 4-8-4z"/><path d="M4 8l8 4 8-4"/><path d="M12 12v8"/></svg>遺品整理</span></div>
+<p class="svc-items">不用品回収・遺品整理・ゴミ屋敷清掃・空き家片付けの見積もりを、対応できる業者へまとめて依頼できます。</p>
+<p class="svc-pr">一度の入力で複数業者の見積もりを比較できます。利用・見積もりは無料で、全国対応・24時間受付です。</p>
+<p class="svc-link"><a href="https://px.a8.net/svt/ejp?a8mat=4BIINS+9ICNIA+5Y1K+5YZ76" rel="nofollow">不用品回収無料一括見積もりの「ぽいみつ」</a>
+  <img border="0" width="1" height="1" src="https://www10.a8.net/0.gif?a8mat=4BIINS+9ICNIA+5Y1K+5YZ76" alt=""></p>
+</div>
+<div class="svc">
+<div class="svc-head"><span class="svc-name">FireWorks（アールクリーニング）</span><span class="svc-area">東京・神奈川・埼玉・千葉の対象市区町村</span></div>
+<div class="svc-chips"><span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16"/><path d="M4 12h16"/><path d="M10 8h4M10 16h4"/></svg>家具</span><span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="3" width="10" height="18"/><path d="M7 10h10"/><path d="M9.5 6v1.5M9.5 13v2"/></svg>家電</span><span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6.5" cy="16.5" r="3.5"/><circle cx="17.5" cy="16.5" r="3.5"/><path d="M6.5 16.5 10.5 8h4l3 8.5M10.5 8 9 16.5M9.8 5.8h2M14.8 5.8l-.3 2.2"/></svg>自転車</span><span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h11v9H3z"/><path d="M14 10h4l3 3v3h-7"/><circle cx="7" cy="18" r="1.8"/><circle cx="17" cy="18" r="1.8"/></svg>粗大ごみ</span></div>
+<p class="svc-items">家具・家電・自転車などの不用品を自宅まで出張回収します。買取できるものは料金から差し引かれます。</p>
+<p class="svc-pr">見積り・出張費・基本料金は無料、追加料金もなし。即日対応可で、買取分は料金から差し引きます。</p>
+<p class="svc-link"><a href="https://px.a8.net/svt/ejp?a8mat=4BIINS+C21EO2+4X26+TR8TE&a8ejpredirect=https%3A%2F%2Fr-cleaning.com%2Funwanted_item%2F%3Faffili8%3DVhfv-s00000022947004" rel="nofollow">FireWorks不用品回収</a>
+<img border="0" width="1" height="1" src="https://www16.a8.net/0.gif?a8mat=4BIINS+C21EO2+4X26+TR8TE" alt=""></p>
+</div>
+<div class="svc">
+<div class="svc-head"><span class="svc-name">遺品整理110番</span><span class="svc-area">全国対応</span></div>
+<div class="svc-chips"><span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8l8-4 8 4v8l-8 4-8-4z"/><path d="M4 8l8 4 8-4"/><path d="M12 12v8"/></svg>遺品整理</span><span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11 12 4l8 7"/><path d="M6 9.5V20h12V9.5"/><path d="M10 20v-5h4v5"/></svg>実家の片付け</span><span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16"/><path d="M4 12h16"/><path d="M10 8h4M10 16h4"/></svg>家財の処分</span></div>
+<p class="svc-items">遺品整理・生前整理の仕分け・搬出・処分を、地域の加盟店が対応します。遺品の買取も相談できます。</p>
+<p class="svc-pr">遺品整理の専門窓口が、地域の加盟店を無料で紹介します。電話受付は24時間365日、全国対応です。</p>
+<p class="svc-link"><a href="https://px.a8.net/svt/ejp?a8mat=4BIINS+C7EB42+39GM+5MIDPE" rel="nofollow">【遺品整理110番】で無料見積してみる</a>
+  <img border="0" width="1" height="1" src="https://www15.a8.net/0.gif?a8mat=4BIINS+C7EB42+39GM+5MIDPE" alt=""></p>
+</div>
+<div class="svc">
+<div class="svc-head"><span class="svc-name">リネットジャパン</span><span class="svc-area">全国対応（一部離島を除く）</span></div>
+<div class="svc-chips"><span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="4" width="14" height="11"/><path d="M3 19h18"/><path d="M9.5 15V19M14.5 15V19"/></svg>パソコン</span><span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="3" width="8" height="18" rx="2"/><path d="M11 18h2"/></svg>携帯・スマホ</span><span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3v5M15 3v5"/><path d="M6 8h12v2a6 6 0 0 1-12 0z"/><path d="M12 16v5"/></svg>小型家電</span></div>
+<p class="svc-items">パソコン・携帯電話・小型家電を宅配便で回収します。パソコンと一緒なら周辺機器や小型家電も同梱できます。</p>
+<p class="svc-pr">環境省認定の宅配回収です。パソコンを含む1箱は無料で、周辺機器や小型家電もまとめて入れられます。</p>
+<p class="svc-link"><a href="//ck.jp.ap.valuecommerce.com/servlet/referral?sid=3789587&pid=892766135" rel="nofollow"><img src="//ad.jp.ap.valuecommerce.com/servlet/gifbanner?sid=3789587&pid=892766135" height="1" width="1" border="0">【国認定】不用PCの宅配便回収<リネットジャパン></a></p>
+</div>
 </div>
 </section>
 
