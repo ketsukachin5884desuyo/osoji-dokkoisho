@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://osoji.dokkoisho.com/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-13</lastmod>
   </url>
   <url>
     <loc>https://osoji.dokkoisho.com/aichi/nagoya/</loc>
@@ -66,10 +66,14 @@
   </url>
   <url>
     <loc>https://osoji.dokkoisho.com/search/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-13</lastmod>
   </url>
   <url>
     <loc>https://osoji.dokkoisho.com/about/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://osoji.dokkoisho.com/privacy/</loc>
+    <lastmod>2026-12-13</lastmod>
   </url>
 </urlset>
