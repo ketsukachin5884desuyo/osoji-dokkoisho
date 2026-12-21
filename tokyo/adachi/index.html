@@ -251,7 +251,17 @@ body.mnav-open .mnav-panel{transform:none;visibility:visible}
 .mnav-top span{font-size:10px;font-weight:700;line-height:1}
 header.topbar{position:static}header.topbar nav.nav{display:none!important}
 }
-</style></head>
+</style>
+<style id="tone-20261221">
+.crumb{flex-wrap:nowrap!important;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.crumb code{display:none}
+.side dd small{display:block;margin-top:2px}
+.side-note{font-size:13px;color:var(--muted);margin:0;line-height:1.7}
+.lead .ln{display:block}
+.lead .ln+.ln{margin-top:6px}
+@media(max-width:640px){.side{padding:18px}.side dd{font-size:17px}}
+</style>
+</head>
 <body><nav class="mnav-bar" aria-label="スマホ用メニュー"><button class="mnav-btn" type="button" data-mnav-open><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span>メニュー</span></button><a class="mnav-btn" href="../../"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11l8-7 8 7"/><path d="M6 10v10h12V10"/></svg><span>ホーム</span></a><a class="mnav-btn" href="../../search/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.8-3.8"/></svg><span>検索</span></a></nav><script type="text/javascript" charset="utf-8" src="//asumi.shinobi.jp/encount"></script>
 <header class="topbar"><div class="topbar-inner">
 <div class="brand"><span class="brand-badge">♻</span><span>足立区 粗大ごみ・ごみ分別ナビ<small>osoji.dokkoisho.com/tokyo/adachi/ ・ 足立区版トップ</small></span></div>
@@ -262,10 +272,10 @@ header.topbar{position:static}header.topbar nav.nav{display:none!important}
 <div class="hero">
 <div class="hero-grid">
 <div>
-<nav class="crumb" aria-label="サイト内の位置"><a href="/">osoji.dokkoisho.com</a><span aria-hidden="true">›</span><span class="here">足立区</span><code>/tokyo/adachi/</code><span>＝ 市区町村トップ（第1層）</span></nav>
+<nav class="crumb" aria-label="サイト内の位置"><a href="/">トップ</a><span aria-hidden="true">›</span><span class="here">足立区</span></nav>
 <span class="eyebrow">● 足立区 公式確認済み ・ 確認日 2026年12月5日</span>
 <h1>足立区の粗大ごみ、<br><em>一辺30cmを超えるもの</em>が<br>粗大ごみです。</h1>
-<p class="lead">足立区の粗大ごみは、一辺の長さが30センチメートルを超えるものが対象です。品目ごとの手数料、申し込み方法、持ち込みのやり方、そして「粗大ごみでは出せないもの」まで、足立区の公式情報でまとめました。持ち込みの手数料は無料です。粗大ごみの捨て方が分からない方は、まず下の「粗大ごみの出し方・申込み方法」をご覧ください。このページは足立区のトップです。</p>
+<p class="lead"><span class="ln">足立区の粗大ごみは、一辺の長さが30センチメートルを超えるものが対象です。</span><span class="ln">このページでは、申込み・手数料・持ち込み・出せないものをまとめています。</span></p>
 <div class="alert"><strong>⚠ 申込みは事前制です。処理券を買う前に必ず申込みを</strong><p>申込みをすると、手数料・収集日・出す場所がわかります。申込みのないものは収集されません。自分で持ち込む場合は手数料が無料です（事前申込みが必要で、足立区在住の確認をします）。</p></div>
 <div class="quick">
 <div class="qcard"><b>インターネット申込み</b><div class="big">24時間受付</div><p>チャットボット・LINEからも申し込めます。収集・持ち込みとも、希望日の7日前までに申し込んでください。</p><a class="btn" href="https://ecolife.e-tumo.jp/sodai-adachi-u/" target="_blank" rel="noopener">足立区粗大ごみインターネット受付 →</a></div>
@@ -276,13 +286,12 @@ header.topbar{position:static}header.topbar nav.nav{display:none!important}
 <aside class="side">
 <h3>まず覚える4つ</h3>
 <dl>
-<dt>収集頻度</dt><dd>申込み制 <small>／ 年末年始を除き毎日収集します</small></dd>
-<dt>出す時刻</dt><dd>収集日の朝8時まで <small>／ 戸建ては玄関先、集合住宅は粗大ごみ置場など</small></dd>
-<dt>手数料</dt><dd>400円〜2,800円 <small>／ 品目で決まる5段階。持ち込みは無料</small></dd>
-<dt>自己搬入</dt><dd>区内2か所 <small>／ 白井運輸（毎日）・新井商店（土日祝）9:00〜16:00、事前申込みが必要</small></dd>
+<dt>収集頻度</dt><dd>申込み制 <small>年末年始を除き毎日収集します</small></dd>
+<dt>出す時刻</dt><dd>収集日の朝8時まで <small>戸建ては玄関先、集合住宅は粗大ごみ置場など</small></dd>
+<dt>手数料</dt><dd>400円〜2,800円 <small>品目で決まる5段階。持ち込みは無料</small></dd>
+<dt>自己搬入</dt><dd>区内2か所 <small>白井運輸（毎日）・新井商店（土日祝）9:00〜16:00、事前申込みが必要</small></dd>
 </dl>
-<p style="font-size:13px;opacity:.9;margin:0">対象の目安： 一辺の長さが30センチメートルを超えるものが粗大ごみです。大きさを測ってから申し込んでください。</p>
-</aside>
+</aside><p class="side-note">対象の目安： 一辺の長さが30センチメートルを超えるものが粗大ごみです。大きさを測ってから申し込んでください。</p>
 
 </div>
 </div>

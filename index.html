@@ -234,7 +234,17 @@ body.mnav-open .mnav-panel{transform:none;visibility:visible}
 .mnav-top span{font-size:10px;font-weight:700;line-height:1}
 header.topbar{position:static}header.topbar nav.nav{display:none!important}
 }
-</style></head>
+</style>
+<style id="tone-20261221">
+.crumb{flex-wrap:nowrap!important;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.crumb code{display:none}
+.side dd small{display:block;margin-top:2px}
+.side-note{font-size:13px;color:var(--muted);margin:0;line-height:1.7}
+.lead .ln{display:block}
+.lead .ln+.ln{margin-top:6px}
+@media(max-width:640px){.side{padding:18px}.side dd{font-size:17px}}
+</style>
+</head>
 <body><nav class="mnav-bar" aria-label="スマホ用メニュー"><button class="mnav-btn" type="button" data-mnav-open><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span>メニュー</span></button><a class="mnav-btn" href="./"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11l8-7 8 7"/><path d="M6 10v10h12V10"/></svg><span>ホーム</span></a><a class="mnav-btn" href="search/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.8-3.8"/></svg><span>検索</span></a></nav>
 <header class="topbar"><div class="topbar-inner">
 <div class="brand"><span class="brand-badge">♻</span><span>ごみの出し方ナビ<small>osoji.dokkoisho.com ・ 全国の市区町村別</small></span></div>
@@ -255,16 +265,16 @@ header.topbar{position:static}header.topbar nav.nav{display:none!important}
 <div class="hero">
 <div class="hero-grid">
 <div>
-<nav class="crumb" aria-label="サイト内の位置"><span class="here">トップ</span><span>＝ サイト共通トップ</span></nav>
-<span class="eyebrow">● 公式確認済みの情報だけを載せています</span>
+<nav class="crumb" aria-label="サイト内の位置"><span class="here">トップ</span></nav>
+<span class="eyebrow">● 公式で確認できた情報を掲載しています</span>
 <h1>お住まいの市区町村の、<br><em>粗大ごみの出し方・手数料</em>が<br>わかるナビです。</h1>
-<p class="lead">粗大ごみ・ごみ分別のルールは市区町村ごとに違います。このサイトは1つのドメインに市区町村ごとの案内を集め、公式情報だけでまとめています。まずお住まいの地域を選んでください。各市のページでは、粗大ごみの捨て方を、出し方・申し込み・手数料・収集日・持ち込み（自己搬入）まで公式情報でまとめています。申し込みは電話とインターネットのどちらでもできます。</p> </div> <div class="side-col">
+<p class="lead"><span class="ln">粗大ごみのルールは、市区町村ごとに決まっています。</span><span class="ln">まず、お住まいの地域を選んでください。</span><span class="ln">各地域のページでは、申込み・手数料・収集日・持ち込みを、公式情報でまとめています。</span></p> </div> <div class="side-col">
 <aside class="side">
-<h2>このサイトの約束</h2>
+<h2>ご利用の前に</h2>
 <dl>
-<dt>ルールは市区町村ごと</dt><dd>粗大ごみの基準・手数料・申込み方は自治体ごとに違います。お住まいの地域のページで確認してください</dd>
-<dt>公式確認だけ</dt><dd>料金・基準・締切は、各市区町村の公式ページで確認できたものだけを載せています</dd>
-<dt>未確認は載せない</dt><dd>確認できていない金額や出し方は書きません。公式で確認が取れ次第、追加します</dd>
+<dt>ルールは市区町村ごと</dt><dd><small>粗大ごみのルールは、お住まいの市区町村ごとに決まっています。地域のページでご確認ください。</small></dd>
+<dt>公式で確認できた内容</dt><dd><small>料金・基準・締切は、公式ページで確認できた内容を、確認日とあわせて掲載しています。</small></dd>
+<dt>順に追加してまいります</dt><dd><small>確認中の品目は、公式で分かり次第、順に追加してまいります。</small></dd>
 </dl>
 </aside>
 </div>
